@@ -1,0 +1,182 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#f5f5f5;
+}
+
+.container{
+  width:1200px;
+  height:740px;
+  background:white;
+  border-radius:50px;
+  overflow:hidden;
+  display:flex;
+  box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* LEFT SIDE */
+
+.left{
+  width:50%;
+  padding:80px 70px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.title{
+  font-size:48px;
+  color:#D7A607;
+  margin-bottom:60px;
+  text-align:center;
+}
+
+.form-group{
+  margin-bottom:30px;
+}
+
+.form-group label{
+  display:block;
+  margin-bottom:10px;
+  font-size:24px;
+  color:#4042D5;
+}
+
+.form-group input{
+  width:100%;
+  height:55px;
+  border:1px solid #BDB7B7;
+  border-radius:12px;
+  padding:0 20px;
+  font-size:18px;
+}
+
+.options{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:35px;
+}
+
+.remember{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:18px;
+}
+
+.forgot{
+  color:#EE9608;
+  text-decoration:none;
+  font-size:18px;
+}
+
+.login-btn{
+  width:100%;
+  height:55px;
+  border:none;
+  border-radius:12px;
+  background:#DDC122;
+  color:white;
+  font-size:24px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.login-btn:hover{
+  opacity:0.9;
+}
+
+/* RIGHT SIDE */
+
+.right{
+  width:50%;
+  position:relative;
+  background:url("fundalLOGARE.png") center/cover no-repeat;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  padding:40px;
+}
+
+.right img{
+  width:250px;
+  margin-bottom:30px;
+}
+
+.right p{
+  width:300px;
+  text-align:center;
+  margin-bottom:40px;
+  font-size:18px;
+  line-height:1.5;
+}
+
+.review-btn{
+  width:340px;
+  height:75px;
+  border:2px solid white;
+  background:#3269A8;
+  color:white;
+  font-size:32px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.review-btn:hover{
+  background:#25558b;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1250px){
+
+  .container{
+    width:95%;
+    height:auto;
+    flex-direction:column;
+  }
+
+  .left,
+  .right{
+    width:100%;
+  }
+
+  .right{
+    min-height:400px;
+  }
+}
+
+@media(max-width:768px){
+
+  .left{
+    padding:50px 30px;
+  }
+
+  .title{
+    font-size:36px;
+  }
+
+  .review-btn{
+    width:100%;
+    max-width:320px;
+    font-size:24px;
+  }
+
+  .options{
+    flex-direction:column;
+    gap:15px;
+    align-items:flex-start;
+  }
+}

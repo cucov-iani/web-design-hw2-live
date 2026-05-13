@@ -1,0 +1,7 @@
+1. Element selector (p) has lowest specificity
+2. Class selector (.text) overrides element selector
+3. ID selector (#unique) overrides class selector
+4. Inline CSS overrides all
+
+Priority order:
+Inline > ID > Class > Element

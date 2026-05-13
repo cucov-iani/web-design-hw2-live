@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Specificity</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+  p {
+    color: green;
+  }
+
+  .text {
+    color: orange;
+  }
+
+  #unique {
+    color: red;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>Specificity Test</h1>
+
+<p>Element selector</p>
+
+<p class="text">Class selector</p>
+
+<p id="unique">ID selector</p>
+
+<p class="text" id="unique" style="color: purple;">
+  Inline style (highest priority)
+</p>
+
+</body>
+</html>

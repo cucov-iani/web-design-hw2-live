@@ -1,0 +1,796 @@
+/* Frame 1 */
+
+position: absolute;
+height: 911px;
+left: 215px;
+right: 214px;
+top: 363px;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 1239px;
+height: 738px;
+left: calc(50% - 1239px/2 + 31.5px);
+top: calc(50% - 738px/2 - 9.5px);
+
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 1200px;
+height: 734px;
+left: 123px;
+top: 81px;
+
+background: #FFFFFF;
+border: 1px solid #000000;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+border-radius: 50px;
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 600px;
+height: 738px;
+left: calc(50% - 600px/2 + 351px);
+top: 77px;
+
+background: url(fundalLOGARE.png);
+border-radius: 0px 50px 50px 0px;
+
+
+/* W */
+
+position: absolute;
+width: 295px;
+height: 66px;
+left: 875px;
+top: 439px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* Button */
+
+position: absolute;
+width: 340px;
+height: 75px;
+left: 853px;
+top: 598px;
+
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 340px;
+height: 75px;
+left: 853px;
+top: 598px;
+
+background: #3269A8;
+border: 2px solid #FFFFFF;
+
+
+/* Leave a review */
+
+position: absolute;
+width: 226px;
+height: 39px;
+left: 910px;
+top: 616px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 32px;
+line-height: 39px;
+/* identical to box height */
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* Group 2 */
+
+position: absolute;
+width: 534px;
+height: 527px;
+left: 176px;
+top: 176px;
+
+
+
+/* Group 7 */
+
+position: absolute;
+width: 462px;
+height: 31px;
+left: 176px;
+top: 176px;
+
+
+
+/* Authentification */
+
+position: absolute;
+width: 462px;
+height: 31px;
+left: 176px;
+top: 176px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 58px;
+text-align: center;
+
+color: #D7A607;
+
+
+
+/* Group 6 */
+
+position: absolute;
+width: 411px;
+height: 86px;
+left: 203px;
+top: 324px;
+
+
+
+/* Email */
+
+position: absolute;
+width: 61px;
+height: 26px;
+left: 203px;
+top: 324px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+
+color: #4042D5;
+
+
+
+/* Rectangle 5 */
+
+position: absolute;
+width: 411px;
+height: 50px;
+left: 203px;
+top: 360px;
+
+background: #FFFFFF;
+border: 1px solid #BDB7B7;
+border-radius: 12px;
+
+
+/* iani.cucov06@e-uvt.ro */
+
+position: absolute;
+width: 193px;
+height: 22px;
+left: 214px;
+top: 374px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Group 5 */
+
+position: absolute;
+width: 411px;
+height: 80px;
+left: 203px;
+top: 483px;
+
+
+
+/* Rectangle 4 */
+
+position: absolute;
+width: 411px;
+height: 50px;
+left: 203px;
+top: 513px;
+
+background: #FFFFFF;
+border: 1px solid #BDB7B7;
+border-radius: 12px;
+
+
+/* •••••• */
+
+position: absolute;
+width: 61px;
+height: 22px;
+left: 217px;
+top: 527px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Parola */
+
+position: absolute;
+width: 99px;
+height: 26px;
+left: 203px;
+top: 483px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+
+color: #4042D5;
+
+
+
+/* Forgot Your password? */
+
+position: absolute;
+width: 261px;
+height: 29px;
+left: 449px;
+top: 589px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+/* identical to box height */
+
+color: #EE9608;
+
+
+
+/* Button login */
+
+position: absolute;
+width: 411px;
+height: 50px;
+left: 203px;
+top: 653px;
+
+
+
+/* Group 4 */
+
+position: absolute;
+width: 411px;
+height: 50px;
+left: 203px;
+top: 653px;
+
+
+
+/* Rectangle 6 */
+
+position: absolute;
+width: 411px;
+height: 50px;
+left: 203px;
+top: 653px;
+
+background: #DDC122;
+border: 1px solid #BDB7B7;
+
+
+/* Authentification */
+
+position: absolute;
+width: 180px;
+height: 29px;
+left: 318px;
+top: 663px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+/* identical to box height */
+
+color: #F0F0F0;
+
+
+
+/* Group 9 */
+
+position: absolute;
+width: 203px;
+height: 24px;
+left: 187px;
+top: 592px;
+
+
+
+/* Keep me logged in */
+
+position: absolute;
+width: 176px;
+height: 24px;
+left: 214px;
+top: 592px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+text-align: center;
+
+color: #000000;
+
+
+
+/* Rectangle 7 */
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 187px;
+top: 594px;
+
+background: #D9D9D9;
+
+
+/* logo 1 */
+
+position: absolute;
+width: 334px;
+height: 273px;
+left: 856px;
+top: 123px;
+
+background: url(logo.png);
+
+
+/* IMG_4507 1 */
+
+position: absolute;
+width: 462px;
+height: 307px;
+left: 813px;
+top: 123px;
+
+background: url(IMG_4507.jpg);
+
+
+/* Frame 1 */
+
+position: absolute;
+height: 911px;
+left: 161px;
+right: 268px;
+top: 381px;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 1338px;
+height: 738px;
+left: 71px;
+top: 39px;
+
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 600px;
+height: 738px;
+left: calc(50% - 600px/2 + 398px);
+top: 39px;
+
+background: #FFFFFF;
+border-radius: 0px 50px 50px 0px;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 1200px;
+height: 734px;
+left: 209px;
+top: 41px;
+
+background: #FFFFFF;
+border: 1px solid #000000;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+border-radius: 50px;
+
+
+/* W */
+
+position: absolute;
+width: 295px;
+height: 66px;
+left: 962px;
+top: 396px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* Button */
+
+position: absolute;
+width: 340px;
+height: 75px;
+left: 907px;
+top: 598px;
+
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 340px;
+height: 75px;
+left: 907px;
+top: 598px;
+
+background: #3269A8;
+border: 2px solid #FFFFFF;
+
+
+/* Leave a review */
+
+position: absolute;
+width: 226px;
+height: 39px;
+left: 964px;
+top: 616px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 32px;
+line-height: 39px;
+/* identical to box height */
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* Group 2 */
+
+position: absolute;
+width: 722px;
+height: 549px;
+left: 42px;
+top: 143px;
+
+
+
+/* Group 7 */
+
+position: absolute;
+width: 462px;
+height: 31px;
+left: 42px;
+top: 143px;
+
+
+
+/* Authentification */
+
+position: absolute;
+width: 462px;
+height: 31px;
+left: 42px;
+top: 143px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 58px;
+text-align: center;
+
+color: #D7A607;
+
+
+
+/* Group 6 */
+
+position: absolute;
+width: 411px;
+height: 97px;
+left: 73px;
+top: 311px;
+
+
+
+/* Rectangle 5 */
+
+position: absolute;
+height: 50px;
+left: 73px;
+right: -538px;
+bottom: 503px;
+
+background: #FFFFFF;
+border: 1px solid #BDB7B7;
+border-radius: 12px;
+
+
+/* Email */
+
+position: absolute;
+width: 61px;
+height: 29px;
+right: -188px;
+top: 311px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* iani.cucov06@e-uvt.ro */
+
+position: absolute;
+width: 193px;
+height: 22px;
+left: 268px;
+top: 374px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Group 5 */
+
+position: absolute;
+width: 411px;
+height: 252px;
+left: 73px;
+top: 311px;
+
+
+
+/* Rectangle 4 */
+
+position: absolute;
+width: 411px;
+height: 50px;
+left: 73px;
+top: 513px;
+
+background: #FFFFFF;
+border: 1px solid #BDB7B7;
+border-radius: 12px;
+
+
+/* •••••• */
+
+position: absolute;
+width: 61px;
+height: 22px;
+left: 271px;
+top: 527px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Parola */
+
+position: absolute;
+width: 71px;
+height: 29px;
+left: 73px;
+top: 311px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Forgot Your password? */
+
+position: absolute;
+width: 261px;
+height: 29px;
+left: 503px;
+top: 589px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+/* identical to box height */
+
+color: #EE9608;
+
+
+
+/* Button login */
+
+position: absolute;
+width: 479px;
+height: 334px;
+left: 73px;
+top: 358px;
+
+
+
+/* Group 4 */
+
+position: absolute;
+width: 479px;
+height: 334px;
+left: 73px;
+top: 358px;
+
+
+
+/* Authentification */
+
+position: absolute;
+width: 180px;
+height: 29px;
+left: 372px;
+top: 663px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+/* identical to box height */
+
+color: #F0F0F0;
+
+
+
+/* Rectangle 6 */
+
+position: absolute;
+height: 50px;
+left: 73px;
+right: -538px;
+bottom: 503px;
+
+background: #DDC122;
+border: 1px solid #BDB7B7;
+
+
+/* Group 9 */
+
+position: absolute;
+width: 203px;
+height: 24px;
+left: 241px;
+top: 592px;
+
+
+
+/* Keep me logged in */
+
+position: absolute;
+width: 176px;
+height: 24px;
+left: 268px;
+top: 592px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+text-align: center;
+
+color: #000000;
+
+
+
+/* Rectangle 7 */
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 241px;
+top: 594px;
+
+background: #D9D9D9;
+
+
+/* logo 1 */
+
+position: absolute;
+width: 334px;
+height: 273px;
+left: 910px;
+top: 123px;
+
+background: url(logo.png);
+
+
+/* IMG_4507 1 */
+
+position: absolute;
+width: 4096px;
+height: 2725px;
+left: -1858px;
+top: -1027px;
+
+background: url(IMG_4507.jpg);

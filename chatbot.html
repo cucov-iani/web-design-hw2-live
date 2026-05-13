@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CUCOV IANI | Chatbot</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="chatbot.css">
+ </head>
+<body>
+<header class="site-header">
+   <div class="logo-row" aria-label="Brand logos">
+
+    <a href="https://www.instagram.com/cucovphotographer/" target="_blank">
+      <figure class="top-logo">
+        <img src="logos/black logo.png" alt="Photography logo">
+      </figure>
+    </a>
+
+    <a href="https://www.instagram.com/westeventss/" target="_blank">
+      <figure class="top-logo">
+        <img src="logos/we - logo_2.png" alt="Videography logo">
+      </figure>
+    </a>
+
+    <a href="https://www.instagram.com/snapbox.tm/" target="_blank">
+      <figure class="top-logo">
+        <img src="logos/snapbox.png" alt="Photo booth logo">
+      </figure>
+    </a>
+
+  </div>
+<nav class="site-nav" aria-label="Main navigation">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="prices.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="card.html">Card</a></li>
+        <li><a href="overview.html">Overview</a></li> 
+        <li><a href="chatbot.html">Chatbot</a></li>
+      </ul>
+    </div>
+  </nav>
+
+<main id="main-content">
+
+  <!-- TITLU -->
+  <section class="page-heading">
+    <div class="container intro-center">
+      <h1>Chatbot</h1>
+      <div class="title-line"></div>
+      <p>
+        Chat with our assistant to get information about our services!
+      </p>
+    </div>
+  </section>
+
+   <!-- CHAT CONTAINER -->
+  <div class="chat-wrapper">
+
+    <div id="chatBox" class="chat-box"></div>
+
+    <form id="chatForm" class="chat-form">
+      <input 
+        type="text" 
+        id="userInput" 
+        placeholder="Type your question..." 
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+
+  </div>
+
+  <script src="chatbot.js"></script>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-flex">
+    <p>&copy; 2026 CUCOV IANI</p>
+    <p><a class="footer-link" href="index.html">Back to Home</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
